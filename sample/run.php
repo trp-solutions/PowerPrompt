@@ -2,7 +2,7 @@
 <?php
 /*
 PowerPrompt is licensed under the Apache License 2.0 license
-https://github.com/TRP-Solutions/power-prompt/blob/main/LICENSE
+https://github.com/trp-solutions/PowerPrompt/blob/main/LICENSE
 */
 declare(strict_types=1);
 require_once __DIR__.'/../lib/PowerPrompt.php';
