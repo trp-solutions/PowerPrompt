@@ -4,15 +4,12 @@ PowerPrompt is licensed under the Apache License 2.0 license
 https://github.com/trp-solutions/PowerPrompt/blob/main/LICENSE
 */
 declare(strict_types=1);
-
-require_once __DIR__.'/PowerPromptIO.php';
-require_once __DIR__.'/PowerPromptOption.php';
-require_once __DIR__.'/PowerPromptString.php';
+namespace TRP\PowerPrompt;
 
 class PowerPrompt {
-	use PowerPromptIOTrait;
-	use PowerPromptOptionTrait;
-	use PowerPromptStringTrait;
+	use IOTrait;
+	use OptionTrait;
+	use StringTrait;
 
 	private static PowerPrompt $instance;
 

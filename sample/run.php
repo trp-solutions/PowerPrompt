@@ -5,7 +5,7 @@ PowerPrompt is licensed under the Apache License 2.0 license
 https://github.com/trp-solutions/PowerPrompt/blob/main/LICENSE
 */
 declare(strict_types=1);
-require_once __DIR__.'/../lib/PowerPrompt.php';
+require_once __DIR__.'/../lib/autoload.php';
 
 date_default_timezone_set('Europe/Copenhagen');
 DEFINE('FILE',__DIR__.'/timestamp');
@@ -16,7 +16,7 @@ $background = isset($param['background']);
 main($background);
 
 function main(bool $background) : void {
-	$pp = PowerPrompt::getInstance();
+	$pp = TRP\PowerPrompt\PowerPrompt::getInstance();
 	$timestamp = is_file(FILE) ? file_get_contents(FILE) : '';
 	$feedback = null;
 

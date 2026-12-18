@@ -4,8 +4,9 @@ PowerPrompt is licensed under the Apache License 2.0 license
 https://github.com/trp-solutions/PowerPrompt/blob/main/LICENSE
 */
 declare(strict_types=1);
+namespace TRP\PowerPrompt;
 
-trait PowerPromptIOTrait {
+trait IOTrait {
 	public function echo(string $string,?int $length = null,string $pad_string = ' ',int $pad_type = STR_PAD_RIGHT) : void {
 		if($length !== null) {
 			$length_add = strlen($string) - mb_strlen($string);
